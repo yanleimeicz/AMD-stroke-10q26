@@ -3,8 +3,7 @@
 All data used in the study are public summary-level or de-identified data. **No raw or derived data are included in
 this repository.** Download the files listed below into the paths given (relative to the project root,
 `COMORBIDITY_ROOT`); several scripts download their inputs themselves (column "Fetched by").
-Sample sizes, phenotype definitions, genome builds and PMIDs for every dataset are given in Additional file 2:
-Table S1 of the manuscript; Table 1 of the manuscript summarises the main sources.
+Sample sizes, phenotype definitions, genome builds and PMIDs for every dataset are given in Table S1 (`Tables_S1-S21.xlsx`) of the Supplemental Data.
 
 GWAS Catalog harmonised files follow the pattern
 `http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/<GCST range>/<GCST>/harmonised/<file>.h.tsv.gz`
@@ -118,4 +117,4 @@ under `results/` (for example `results/revision/mr/mr_revised_all.tsv`, `results
 `results/story/pathway_mr.tsv`, `results/revision5/10q26_stroke_contrast_hksj.tsv`) and plotting extracts in
 `submission/build/figdata/` and `submission/revision/build/figdata/` (written by the `fig_export*.R`,
 `rev_fig_export.R` and `rev_s4_export.R` scripts). These files are not included here; they are reproduced by
-running the pipeline, and every number shown in the figures is also in Additional file 2.
+running the pipeline, and every number shown in the figures is also in the Supplemental Tables (`Tables_S1-S21.xlsx`).
